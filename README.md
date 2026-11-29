@@ -11,6 +11,7 @@ All my leetcode solutions will appear here.
 | [0054-spiral-matrix](https://github.com/sakshamtomar1/leetcode-solutions/tree/main/0054-spiral-matrix/) | Medium |
 | [0055-jump-game](https://github.com/sakshamtomar1/leetcode-solutions/tree/main/0055-jump-game/) | Medium |
 | [0169-majority-element](https://github.com/sakshamtomar1/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+| [0238-product-of-array-except-self](https://github.com/sakshamtomar1/leetcode-solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0274-h-index](https://github.com/sakshamtomar1/leetcode-solutions/tree/main/0274-h-index/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/sakshamtomar1/leetcode-solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/sakshamtomar1/leetcode-solutions/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
@@ -84,4 +85,8 @@ All my leetcode solutions will appear here.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/sakshamtomar1/leetcode-solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/sakshamtomar1/leetcode-solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 <!---LeetCode Topics End-->
